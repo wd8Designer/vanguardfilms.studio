@@ -20,18 +20,25 @@
   <meta property="og:url" content="https://vanguardfilms.studio/">
   <meta property="og:title" content="Vanguard Films | Premium Short Film & Cinematic Production Studio">
   <meta property="og:description" content="Luxury short film and commercial production studio. We create cinematic, high-end visual stories that people remember.">
-  <meta property="og:image" content="https://vanguardfilms.studio/assets/images/hero_poster.png">
+  <meta property="og:image" content="https://vanguardfilms.studio/assets/images/hero_poster.webp">
 
   <!-- --- TWITTER CARD --- -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://vanguardfilms.studio/">
   <meta name="twitter:title" content="Vanguard Films | Premium Short Film & Cinematic Production Studio">
   <meta name="twitter:description" content="Luxury short film and commercial production studio. We create cinematic, high-end visual stories that people remember.">
-  <meta name="twitter:image" content="https://vanguardfilms.studio/assets/images/hero_poster.png">
+  <meta name="twitter:image" content="https://vanguardfilms.studio/assets/images/hero_poster.webp">
 
-  <!-- --- FONTS PRECONNECT --- -->
+  <!-- --- FONTS PRECONNECT & ASYNC LOAD --- -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  </noscript>
+
+  <!-- --- PRELOAD HERO LCP IMAGE --- -->
+  <link rel="preload" fetchpriority="high" as="image" href="assets/images/hero_poster.webp" type="image/webp">
 
   <!-- --- STYLESHEET --- -->
   <link rel="stylesheet" href="styles.css">
@@ -48,7 +55,7 @@
         "@type": "LocalBusiness",
         "@id": "https://vanguardfilms.studio/#studio",
         "name": "Vanguard Films",
-        "image": "https://vanguardfilms.studio/assets/images/hero_poster.png",
+        "image": "https://vanguardfilms.studio/assets/images/hero_poster.webp",
         "priceRange": "$$$$",
         "telephone": "+1-800-555-0199",
         "email": "hello@vanguardfilms.studio",
@@ -204,7 +211,7 @@
 
         <div class="hero-visual-container reveal reveal-fade-right">
           <div class="hero-media-wrapper cursor-hover-media" id="heroMediaWrapper">
-            <img src="assets/images/hero_poster.png" alt="Director on set holding cinema camera rig under gold lighting beams" class="hero-poster-img" loading="eager" width="560" height="520">
+            <img src="assets/images/hero_poster.webp" alt="Director on set holding cinema camera rig under gold lighting beams" class="hero-poster-img" loading="eager" width="560" height="520">
             <div class="hero-media-overlay"></div>
             <!-- Floating film frames / badges -->
             <div class="floating-badge floating-badge-1">
@@ -291,7 +298,7 @@
           <article class="project-card reveal reveal-fade-up">
             <div class="project-image-wrapper cursor-hover-project" aria-label="Play project trailer">
               <span class="project-tag">Sci-Fi Short</span>
-              <img src="assets/images/project_last_echo.png" alt="Solitary astronaut looking at a golden light beam across an alien canyon landscape" class="project-img" loading="lazy" width="600" height="337">
+              <img src="assets/images/project_last_echo.webp" alt="Solitary astronaut looking at a golden light beam across an alien canyon landscape" class="project-img" loading="lazy" width="600" height="337">
               <div class="hero-media-overlay"></div>
             </div>
             <div class="project-meta-wrapper">
@@ -319,7 +326,7 @@
           <article class="project-card reveal reveal-fade-up">
             <div class="project-image-wrapper cursor-hover-project" aria-label="Play project trailer">
               <span class="project-tag">Brand Documentary</span>
-              <img src="assets/images/project_aperture.png" alt="A watchmaker assembling complex mechanical components under warm work lights" class="project-img" loading="lazy" width="600" height="337">
+              <img src="assets/images/project_aperture.webp" alt="A watchmaker assembling complex mechanical components under warm work lights" class="project-img" loading="lazy" width="600" height="337">
               <div class="hero-media-overlay"></div>
             </div>
             <div class="project-meta-wrapper">
@@ -347,7 +354,7 @@
           <article class="project-card reveal reveal-fade-up">
             <div class="project-image-wrapper cursor-hover-project" aria-label="Play project trailer">
               <span class="project-tag">Music Video</span>
-              <img src="assets/images/project_symphony.png" alt="Elegant dancer performing a theatrical routine in a dramatic concrete concert hall" class="project-img" loading="lazy" width="600" height="337">
+              <img src="assets/images/project_symphony.webp" alt="Elegant dancer performing a theatrical routine in a dramatic concrete concert hall" class="project-img" loading="lazy" width="600" height="337">
               <div class="hero-media-overlay"></div>
             </div>
             <div class="project-meta-wrapper">
@@ -535,7 +542,7 @@
     <section id="why-choose-us" aria-labelledby="why-heading">
       <div class="container grid-2 why-grid">
         <div class="why-image-wrapper reveal reveal-scale">
-          <img src="assets/images/why_choose_us.png" alt="Close up of professional anamorphic camera lenses and focal rings on set" class="why-image" loading="lazy" width="600" height="580">
+          <img src="assets/images/why_choose_us.webp" alt="Close up of professional anamorphic camera lenses and focal rings on set" class="why-image" loading="lazy" width="600" height="580">
         </div>
         <div class="why-content reveal reveal-fade-right">
           <span class="subtitle">Our DNA</span>
@@ -650,7 +657,7 @@
         <div class="bts-grid">
           <!-- Item 1 -->
           <div class="bts-item reveal reveal-scale">
-            <img src="assets/images/bts_camera.png" alt="A cinematographer aligning focus parameters on a heavy camera rig stabilizer gimbal" class="bts-img" loading="lazy" width="600" height="450">
+            <img src="assets/images/bts_camera.webp" alt="A cinematographer aligning focus parameters on a heavy camera rig stabilizer gimbal" class="bts-img" loading="lazy" width="600" height="450">
             <div class="bts-overlay">
               <span class="bts-title">Principal Cinematography</span>
               <span class="bts-spec">RED V-Raptor / DJI Ronin 2</span>
@@ -659,7 +666,7 @@
 
           <!-- Item 2 -->
           <div class="bts-item reveal reveal-scale delay-100">
-            <img src="assets/images/bts_lighting.png" alt="Huge studio stage with hanging lighting panels casting dramatic soft light shapes" class="bts-img" loading="lazy" width="600" height="375">
+            <img src="assets/images/bts_lighting.webp" alt="Huge studio stage with hanging lighting panels casting dramatic soft light shapes" class="bts-img" loading="lazy" width="600" height="375">
             <div class="bts-overlay">
               <span class="bts-title">Atmospheric Lighting Configuration</span>
               <span class="bts-spec">Arri Skypanels / Astera Tubes</span>
@@ -668,7 +675,7 @@
 
           <!-- Item 3 -->
           <div class="bts-item reveal reveal-scale">
-            <img src="assets/images/bts_directing.png" alt="A director sitting closely to multiple monitor displays with a headpiece" class="bts-img" loading="lazy" width="600" height="375">
+            <img src="assets/images/bts_directing.webp" alt="A director sitting closely to multiple monitor displays with a headpiece" class="bts-img" loading="lazy" width="600" height="375">
             <div class="bts-overlay">
               <span class="bts-title">Directorial Supervision</span>
               <span class="bts-spec">Dual CineMonitor HD Setup</span>
@@ -677,7 +684,7 @@
 
           <!-- Item 4 -->
           <div class="bts-item reveal reveal-scale delay-100">
-            <img src="assets/images/bts_editing.png" alt="A dark color grading room with a large screen and dedicated resolve grading panel board" class="bts-img" loading="lazy" width="600" height="450">
+            <img src="assets/images/bts_editing.webp" alt="A dark color grading room with a large screen and dedicated resolve grading panel board" class="bts-img" loading="lazy" width="600" height="450">
             <div class="bts-overlay">
               <span class="bts-title">Post-Production Color Lab</span>
               <span class="bts-spec">DaVinci Resolve / OLED Client Monitor</span>
@@ -705,7 +712,7 @@
                   "Working with Vanguard Films completely changed how we pitch our watches. The documentary they created didn't just explain our watch mechanisms; it communicated our family's heritage and attention to detail. Absolute masterclass in branding."
                 </blockquote>
                 <div class="testimonial-profile">
-                  <img src="assets/images/avatar_sarah.png" alt="Sarah Jenkins portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
+                  <img src="assets/images/avatar_sarah.webp" alt="Sarah Jenkins portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
                   <div class="testimonial-info">
                     <h4>Sarah Jenkins</h4>
                     <p>Creative Director, Chronos Luxury Watches</p>
@@ -720,7 +727,7 @@
                   "Their speed, communication, and eye for premium cinematography are unparalleled. We launched our tech startup opener film with them, and it generated massive investor interest. Highly recommend their principal production squad."
                 </blockquote>
                 <div class="testimonial-profile">
-                  <img src="assets/images/avatar_marcus.png" alt="Marcus Vance portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
+                  <img src="assets/images/avatar_marcus.webp" alt="Marcus Vance portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
                   <div class="testimonial-info">
                     <h4>Marcus Vance</h4>
                     <p>Co-Founder & CEO, Zenith Analytics</p>
@@ -735,7 +742,7 @@
                   "The visual execution of Symphony of Silence was a stunning translation of my music. They integrated concrete shadow plays and lights in a way that felt like fine art. I couldn't be happier with the final results."
                 </blockquote>
                 <div class="testimonial-profile">
-                  <img src="assets/images/avatar_elena.png" alt="Elena Rostova portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
+                  <img src="assets/images/avatar_elena.webp" alt="Elena Rostova portrait" class="testimonial-avatar" loading="lazy" width="60" height="60">
                   <div class="testimonial-info">
                     <h4>Elena Rostova</h4>
                     <p>Musical Artist, Sony Music</p>

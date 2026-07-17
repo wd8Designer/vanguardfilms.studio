@@ -85,12 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   };
-
-  window.addEventListener('scroll', () => {
-    handleHeaderScroll();
-    handleScrollspy();
-  });
-  handleHeaderScroll();
+  // Event listener moved to consolidated scroll handler below
 
   // Smooth scroll to anchor links
   navLinks.forEach(link => {
@@ -226,7 +221,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-  window.addEventListener('scroll', handleTimelineProgress);
+  // Consolidated passive scroll handler for maximum rendering performance
+  let scrollScheduled = false;
+  const onScroll = () => {
+    if (!scrollScheduled) {
+      scrollScheduled = true;
+      requestAnimationFrame(() => {
+        handleHeaderScroll();
+        handleScrollspy();
+        handleTimelineProgress();
+        scrollScheduled = false;
+      });
+    }
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Execute initial checks
+  handleHeaderScroll();
+  handleTimelineProgress();
 
   // ==========================================
   // 6. TESTIMONIALS SLIDER
